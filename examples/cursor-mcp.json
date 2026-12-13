@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "workspace-actions": {
+      "command": "npx",
+      "args": ["tsx", "C:/Users/aravi/Documents/Ai Agents/Review Agent MCP Server/src/index.ts"],
+      "env": {
+        "EMAIL_PROVIDER": "resend",
+        "EMAIL_API_KEY": "your-email-api-key",
+        "EMAIL_FROM": "noreply@yourdomain.com",
+        "GOOGLE_APPLICATION_CREDENTIALS": "C:/absolute/path/to/credentials.json"
+      }
+    }
+  }
+}
